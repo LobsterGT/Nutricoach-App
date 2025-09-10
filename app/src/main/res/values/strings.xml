@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Assignment3</string>
+    <string name="title_activity_welcome_screen">WelcomeScreen</string>
+    <string name="title_activity_login_screen">LoginScreen</string>
+    <string name="title_activity_questionnaire">Questionnaire</string>
+    <string name="title_activity_homescreen">HomeScreen</string>
+    <string name="title_activity_test">test</string>
+    <string name="title_activity_haha">haha</string>
+    <string name="title_activity_insight_screen">InsightScreen</string>
+    <string name="title_activity_setting_screen">SettingScreen</string>
+    <string name="title_activity_nutri_coach_screen">NutriCoachScreen</string>
+    <string name="prompt_placeholder">Generate a short encouraging message(paragraph) to help this patient to improve their fruit intake. Limit it within 50 words</string>
+    <string name="data_pattern_placeholder">Analyze the following patient data and provide 3 interesting patterns or insights.
+    Separate each insight with a newline.</string>
+
+</resources>
